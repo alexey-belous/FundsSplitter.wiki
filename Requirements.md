@@ -1,1 +1,39 @@
 # Use cases
+## Highest
+### 1. Set up of chat
+#### Workflow
+1. User creates a chat and invites all members to it.
+1. User adds FundsSplitter bot to the chat.
+1. *Since bot cannot get all members of the chat at once,* each user must send `/join` command to the bot to be initialized. Another option is to add expense to the bot. In this case member will be added to the group on the bot-side automatically.
+
+### 2. Adding expense
+#### Workflow
+1. User sends `/pay [amount] [description]` command to the bot.
+1. Bot saves received transaction. **IMPORTANT NOTE: Added payment will be splitted only between chat members, that has sent `/join` or `/pay` commands.**
+1. Bot answers with message, that contains entered information along with splitting members.
+
+### 3. Computing debts resolving transactions 
+#### Workflow
+1. User sends `/debts` command to the bot.
+1. Bot answers with table of transactions:
+```
+-----------------------------
+| From     | To    | Amount |
+-----------------------------
+|          |       |        |
+```
+
+## Hight
+### 1. Edit expense
+#### Workflow
+*TBD:*
+
+### 2. Delete expense
+#### Workflow
+*TBD:*
+
+
+### 3. Set splitting members
+#### Workflow
+*TBD:*
+
