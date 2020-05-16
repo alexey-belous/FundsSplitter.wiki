@@ -34,7 +34,3 @@
 *TBD:*
 
 
-### 3. Set splitting members
-#### Workflow
-*TBD:*
-
