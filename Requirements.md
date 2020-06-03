@@ -5,7 +5,8 @@
 1. User creates a chat and invites all members to it.
 1. User adds FundsSplitter bot to the chat.
 1. *Since bot cannot get all members of the chat at once,* each user must send `/join` command to the bot to be initialized. Another option is to add expense to the bot. In this case member will be added to the group on the bot-side automatically.
-1.`/join [@member]` command allows to add another user to the bot registry.
+1. ~~`/join [@member]` command allows to add another user to the bot registry.~~ _- couldn't be implemented due to Telegram API only return mention with username in such messages. But it doesn't return a user id and other information._
+
 
 ### 2. Adding expense
 #### Workflow
