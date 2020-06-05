@@ -11,26 +11,29 @@
 ### 2. Adding expense
 #### Workflow
 1. User sends `/pay [amount] [description]` command to the bot.
-1. Bot saves received transaction. **IMPORTANT NOTE: Added payment will be splitted only between chat members, that has sent `/join` or `/pay` commands.**
+1. Bot saves received transaction. **IMPORTANT NOTE: Added payment will be split only between chat members, that has sent `/join` or `/pay` commands.**
 1. Bot answers with message, that contains entered information along with splitting members.
 
 ### 3. Computing debts resolving transactions 
 #### Workflow
 1. User sends `/debts` command to the bot.
-1. Bot answers with table of transactions:
+1. Bot answers in following format:
 ```
------------------------------
-| From     | To    | Amount |
------------------------------
-|          |       |        |
+user from --> user to: amount.
 ```
 
 ## Hight
-### 1. Edit expense
+### 1. Settling up
+#### Workflow
+1. User sends `/settle-up @username amount]` command to the bot.
+1. Bot saves received settling transaction.
+1. Bot answers with entered information.
+
+### 2. Edit expense
 #### Workflow
 *TBD:*
 
-### 2. Delete expense
+### 3. Delete expense
 #### Workflow
 *TBD:*
 
